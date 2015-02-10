@@ -1,4 +1,4 @@
-Welcome to the mead-museum-tours wiki! We are developing a mobile  
+**Welcome to the mead-museum-tours wiki! **
 
 Here are other pages that our group is using to coordinate this project:
 
@@ -8,7 +8,7 @@ Here are other pages that our group is using to coordinate this project:
 
 [Requirements Document](https://docs.google.com/a/mtholyoke.edu/document/d/1G97K48nrvHKjm7hHjk4AAmg9BKbl8vyQLK7sa7ZGuCk/edit#)
 
-Here is the initial description of our project: 
+**Here is the initial description of our project: **
 
 Making the sound of art come alive at the Mead Art Museum
 
