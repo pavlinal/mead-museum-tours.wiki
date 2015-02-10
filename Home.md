@@ -1,4 +1,4 @@
-Welcome to the mead-museum-tours wiki!
+Welcome to the mead-museum-tours wiki! We are developing a mobile  
 
 Here are other pages that our group is using to coordinate this project:
 https://trello.com/b/zOxjArgM/mead-art-museum-project
