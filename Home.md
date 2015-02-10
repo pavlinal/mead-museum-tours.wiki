@@ -1,8 +1,11 @@
 Welcome to the mead-museum-tours wiki! We are developing a mobile  
 
 Here are other pages that our group is using to coordinate this project:
+
 [Trello](https://trello.com/b/zOxjArgM/mead-art-museum-project)
+
 [Slack](https://mead-museum-app.slack.com/)
+
 [Requirements Document](https://docs.google.com/a/mtholyoke.edu/document/d/1G97K48nrvHKjm7hHjk4AAmg9BKbl8vyQLK7sa7ZGuCk/edit#)
 
 Here is the initial description of our project: 
